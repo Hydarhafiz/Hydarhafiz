@@ -8,7 +8,6 @@ Based in Kemaman, Terengganu, Malaysia — open to relocation across Malaysia an
 
 - **[Banking Agent Reliability Lab](https://github.com/Hydarhafiz/banking-agent-reliability-lab)** ([Live Demo](https://banking-agent-reliability-lab.onrender.com/)): Evaluation-driven banking support AI agent over 698 policy documents. Combined semantic search and deterministic Python guardrails to lift held-out task completion by +40% relative (`12.5% → 17.5%`), eliminate 100% of invalid tool calls (`126/126` guardrail recoveries, `0` false blocks), and cut cost per solved task by 48.1% (`92%` prompt caching) across 240 unseen test runs. Packaged in a slim Dockerized FastAPI app with CI and live trace replay.
 - **[Evidence RAG Lab](https://github.com/Hydarhafiz/evidence-rag-lab):** Reproducible RAG claim-verification and evaluation harness over 5,000 curated passages using BM25, BGE embeddings, Qdrant, and LangChain — achieving `91.3%` evidence recall@5 and `73.3%` verdict accuracy across 60 held-out claims with resumable batch execution and 120 passing automated tests.
-- **[AnotherEdenAI](https://github.com/Hydarhafiz/AnotherEdenAI):** Personal GraphRAG lineup recommendation system built with FastAPI, Neo4j, LangGraph, Pydantic validation, and bounded fallback workflows *(active development)*.
 
 ## Professional Experience Highlights
 
